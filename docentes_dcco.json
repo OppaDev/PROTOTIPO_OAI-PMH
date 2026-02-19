@@ -1,0 +1,62 @@
+[
+    {
+        "nombre_completo": "Mayra Alvarez",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0001-9427-5766",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Walter Fuertes",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0002-4456-4856",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Edison Lascano",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0002-0200-7543",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Sang Yoo",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0003-1376-3843",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Ramiro Delgado",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0003-2549-1486",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Eleana Jerez",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0003-0937-0529",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Angel Cudco",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0003-4825-650X",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Efraín Fonseca",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0001-7129-9335",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Tatiana Gualotuna",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0009-0005-2373-2815",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    },
+    {
+        "nombre_completo": "Geovanny Raura",
+        "afiliacion": "DCCO-ESPE",
+        "orcid": "0000-0002-2045-6350",
+        "url_perfil": "https://dcco.espe.edu.ec/planta-docente/"
+    }
+]
